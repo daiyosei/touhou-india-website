@@ -70,7 +70,8 @@ cat <<EOF > "$HTML_FILE"
                     </span>
                 </h1>
                 <nav class="main-nav">
-                    <b><a href="https://discord.gg/WUtvqWzggk" target="_blank">Discord</a></b>
+                    <img src="img/sanae-final.webp" style="height:90px;" alt="Sanae Pointing at the Discord join button">
+		    <b><a href="https://discord.gg/WUtvqWzggk" target="_blank"><span class="rainbow_text_animated">Discord</span></a></b>
                     <b><a href="/">Home</a></b>
                     <b><a href="https://www.reddit.com/r/TouhouIndia/" target="_blank">r/TouhouIndia</a></b>
                 </nav>
